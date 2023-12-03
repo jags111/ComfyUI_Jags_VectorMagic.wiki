@@ -5,4 +5,4 @@ The repo contains some cool features and the wiki pages will explore same in dep
 
 Always check to ensure both comfyUI and the nodes are updated to the latest builds and all dependencies are installed.
 
-![](images/JagsvectorworkSDXL_tiledsampler_explore002.png)
+![](https://github.com/jags111/ComfyUI_Jags_VectorMagic/blob/main/images/JagsvectorworkSDXL_tiledsampler_explore001.png)
